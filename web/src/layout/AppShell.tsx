@@ -4,6 +4,7 @@ import {
   Receipt, Search, Settings, ShieldCheck, Sparkles, Store, Ticket, UserRound, X,
 } from 'lucide-react';
 import { useEffect, useState } from 'react';
+import { NetworkBanner } from './NetworkBanner';
 import type { FormEvent, ReactNode } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router';
 import { api } from '@/lib/api';
@@ -400,6 +401,7 @@ export function AppShell() {
         </aside>
         <main className="min-w-0 flex-1 px-4 py-6 sm:px-6 lg:px-8">
           <Outlet />
+          <NetworkBanner />
         </main>
       </div>
 
